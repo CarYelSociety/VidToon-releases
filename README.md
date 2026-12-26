@@ -2,6 +2,7 @@
 
 Versiones publicadas de VidToon para Android. Aquí solo están los APK, no el código.
 
+- [VidToon 0.2.45](https://raw.githubusercontent.com/CarYelSociety/VidToon-releases/main/VidToon-0.2.45.apk)
 - [VidToon 0.2.44](https://raw.githubusercontent.com/CarYelSociety/VidToon-releases/main/VidToon-0.2.44.apk)
 - [VidToon 0.2.43](https://raw.githubusercontent.com/CarYelSociety/VidToon-releases/main/VidToon-0.2.43.apk)
 
