@@ -1,6 +1,6 @@
 {
-  "versionCode": 50,
-  "versionName": "0.2.46",
-  "notes": "Pantalla de música, miniaturas al adelantar y descarga de listas completas",
-  "url": "https://raw.githubusercontent.com/CarYelSociety/VidToon-releases/main/VidToon-0.2.46.apk"
+  "versionCode": 51,
+  "versionName": "0.2.47",
+  "notes": "Arreglo: la barra y los minutos avanzan en la pantalla de música",
+  "url": "https://raw.githubusercontent.com/CarYelSociety/VidToon-releases/main/VidToon-0.2.47.apk"
 }
